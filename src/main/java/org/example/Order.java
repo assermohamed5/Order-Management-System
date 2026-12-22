@@ -85,7 +85,7 @@ public class Order {
         }
 
         if (status != OrderStatus.PENDING) {
-            throw new IllegalStateException("Items can only be changed while the order is PENDING. Current status: " + status.getLabel());
+            throw new IllegalStateException("Items can only be changed while the order is PENDING. Current status: " + status);
         }
 
         String targetId = productId.trim();

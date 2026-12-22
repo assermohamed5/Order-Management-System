@@ -50,7 +50,7 @@ public class Main {
                     System.out.println("Please Enter Customer Name: ");
                     String name = scanner.nextLine();
 
-                    if (name.isEmpty()||name.isBlank() ) {
+                    if (name.isBlank()) {
                         System.out.println("Error: Customer name cannot be empty, no order created ");
                     } else {
                         Order order = store.createOrder(name);

@@ -45,7 +45,7 @@ public class Store {
 
     public Order createOrder(String customerName){
         if (customerName == null || customerName.isBlank()) {
-            throw new IllegalArgumentException("customerName not found: " + customerName);
+            throw new IllegalArgumentException("Customer name cannot be blank.");
         }
         String orderId = "ORD-" + nextOrderNumber;
         Order order = new Order(orderId, customerName);
