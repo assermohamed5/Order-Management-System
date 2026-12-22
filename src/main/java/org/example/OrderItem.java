@@ -20,7 +20,7 @@ public class OrderItem {
     }
     public void increaseQuantity(int extra){
         if (extra < 1 || quantity + extra > 50) {
-            throw new IllegalArgumentException("Invalid quantity,TQuantity must be between 1 and 50.");
+            throw new IllegalArgumentException("Invalid quantity,Quantity must be between 1 and 50.");
         }
         quantity+=extra;
     }
